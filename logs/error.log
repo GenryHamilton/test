@@ -1,0 +1,21 @@
+2025/10/27 17:53:05 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:05 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:05 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:05 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:06 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:06 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:06 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:06 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:07 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:07 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:09 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:09 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:12 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:12 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:19 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:19 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:32 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:32 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:58 [emerg] 11#11: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:53:58 [emerg] 12#12: no "ssl_certificate" is defined for the "listen ... ssl" directive in /etc/nginx/http.d/default.conf:1
+2025/10/27 17:54:56 [notice] 27#27: signal process started

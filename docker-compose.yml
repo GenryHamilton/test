@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: pet-project-web
+    ports:
+      - "8080:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/http.d/default.conf:ro
+      - ./:/var/www/html:ro
+      - ./logs:/var/log/nginx
+      - ./nginx-selfsigned.crt:/etc/ssl/nginx-selfsigned.crt
+      - ./nginx-selfsigned.key:/etc/ssl/nginx-selfsigned.key  
+    environment:
+      - PHP_FPM_PM_MAX_CHILDREN=20
+      - PHP_FPM_PM_START_SERVERS=5
+      - PHP_FPM_PM_MIN_SPARE_SERVERS=5
+      - PHP_FPM_PM_MAX_SPARE_SERVERS=10
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - pet-network
+
+networks:
+  pet-network:
+    driver: bridge
+
